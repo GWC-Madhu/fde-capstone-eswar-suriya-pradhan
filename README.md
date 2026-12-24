@@ -1,12 +1,12 @@
-# GWC FDE Capstone - eswarsuriya-dotcom
+# GWC FDE Capstone — eswarsuriya-dotcom
 
 Welcome to the FDE Capstone repository for **eswarsuriya-dotcom**!
 
 ## Folder Structure
-- [level-1-data-foundations](./level-1-data-foundations/README.md)
-- [level-2-data-analysis](./level-2-data-analysis/README.md)
-- [level-3-data-visualization](./level-3-data-visualization/README.md)
-- [level-4-mini-capstone](./level-4-mini-capstone/README.md)
+- [level-1-data-foundations](./level-1-data-foundations/)
+- [level-2-data-analysis](./level-2-data-analysis/)
+- [level-3-data-visualization](./level-3-data-visualization/)
+- [level-4-mini-capstone](./level-4-mini-capstone/)
 
 ## Program
 GWC DATA.AI · FDE Curriculum · Levels 1–4
